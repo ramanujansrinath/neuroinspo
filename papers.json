@@ -1813,5 +1813,20 @@
     "journal": "Current Biology",
     "abstract": "Time is a critical component of memory, yet how the hippocampus incorporates temporal information with the sensory contents of memories remains unclear. We hypothesized that the hippocampus can learn arbitrary sequences through rapid changes in the tuning and population geometry of individual neurons to mirror the sequence structure. We recorded single-unit activity from 134 neurons in the hippocampus of 17 patients with epilepsy while they viewed sequences of visual scenes that were presented repeatedly in the same order by looping from the end to start. As the sequence repeated, hippocampal neurons that were initially responsive to one scene in the sequence began responding to the other scenes proportional to their temporal proximity. The population vectors of spiking activity across recorded hippocampal neurons for each scene came to form a high-dimensional ring topology that encoded the circular structure of the sequence in a manner that preserved the serial order of the scenes. These effects were not observed when sequences were scrambled upon each repetition to destroy temporal structure nor were they observed in brain regions outside of the hippocampus for both structured and random sequences. These findings suggest that temporal structure governs the representation of sensory stimuli in human hippocampal neurons.",
     "is_author": false
+  },
+  {
+    "doi": "10.64898/2026.12.04.771462",
+    "url": "https://doi.org/10.64898/2026.12.04.771462",
+    "thumbnail": "thumbnails/122.png",
+    "title": "Susceptibility of human valence judgment to model-guided, near-indiscriminable visual perturbation",
+    "citation": "Kim and DiCarlo, 2026",
+    "full_citation": "Kim and DiCarlo, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Kim",
+    "last_author": "DiCarlo",
+    "pub_date": "2026-12-05",
+    "journal": null,
+    "abstract": "Contemporary artificial neural networks (ANNs) increasingly model human visual processing and its resulting perceptual states, but their potential to guide non-invasive, non-detectable modulation of other mental states remains largely unexplored. Here, we show that human valence judgment is susceptible to targeted, nearly indiscriminable image perturbations identified by such ANNs. Using ANN models extended to predict image-evoked human valence judgments, we identified low-norm pixel perturbations that maximized model-predicted judgment shifts. Large-scale online psychophysics revealed that these perturbations did cause targeted shifts in population-average valence judgments. Notably, significant shifts persisted even when perturbations were nearly indiscriminable, including cases in which forced-choice matching accuracy did not differ significantly from chance. These findings highlight the technological potential of today's image-computable models for modulating affective judgments, while raising concerns about their covert adversarial use.",
+    "is_author": false
   }
 ]

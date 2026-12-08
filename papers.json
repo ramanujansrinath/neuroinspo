@@ -1828,5 +1828,35 @@
     "journal": null,
     "abstract": "Contemporary artificial neural networks (ANNs) increasingly model human visual processing and its resulting perceptual states, but their potential to guide non-invasive, non-detectable modulation of other mental states remains largely unexplored. Here, we show that human valence judgment is susceptible to targeted, nearly indiscriminable image perturbations identified by such ANNs. Using ANN models extended to predict image-evoked human valence judgments, we identified low-norm pixel perturbations that maximized model-predicted judgment shifts. Large-scale online psychophysics revealed that these perturbations did cause targeted shifts in population-average valence judgments. Notably, significant shifts persisted even when perturbations were nearly indiscriminable, including cases in which forced-choice matching accuracy did not differ significantly from chance. These findings highlight the technological potential of today's image-computable models for modulating affective judgments, while raising concerns about their covert adversarial use.",
     "is_author": false
+  },
+  {
+    "doi": "10.64898/2026.12.04.770444",
+    "url": "https://doi.org/10.64898/2026.12.04.770444",
+    "thumbnail": "thumbnails/123.png",
+    "title": "Dynamic vision as a low-activity combination of static image responses",
+    "citation": "Causin et al., 2026",
+    "full_citation": "Causin, Livingstone, and Wurm, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Causin",
+    "last_author": "Wurm",
+    "pub_date": "2026-12-07",
+    "journal": null,
+    "abstract": "Visual perception happens in a dynamic world, yet much of our knowledge about the ventral visual system is based on static images flashed out of a blank screen. To directly compare static and dynamic visual processing, we presented three macaques with 100 image−movie pairs while recording multiunit activity from face-selective patches in inferotemporal cortex. Each image was displayed either in isolation or as the final frame of a movie, matching visual input and duration across conditions. Images evoked much larger responses than movies and spanned a longer trajectory at the onset, yet tuning preference and population geometry remained remarkably stable. Moreover, movie responses showed the same bottom-up hierarchical order seen for images, with low-level features progressively evolving into high-level features over time. Together, these findings challenge the necessity of predictive top-down mechanisms to explain dynamic visual processing. Instead, we propose a minimal model: dynamic vision can be largely understood as a low-activity combination of static image responses.",
+    "is_author": false
+  },
+  {
+    "doi": "10.64898/2026.12.04.771346",
+    "url": "https://doi.org/10.64898/2026.12.04.771346",
+    "thumbnail": "thumbnails/124.png",
+    "title": "Spatial encoding in area MT shapes motion perception",
+    "citation": "Arancibia et al., 2026",
+    "full_citation": "Arancibia, Yates, Huk, Hyafil, and Wimmer, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Arancibia",
+    "last_author": "Wimmer",
+    "pub_date": "2026-12-07",
+    "journal": null,
+    "abstract": "Judging the moving direction of a visual stimulus often requires integrating noisy, dynamic information across both time and space. In primates, neurons in the middle temporal area (MT) encode instantaneous motion evidence within their receptive fields, and downstream areas integrate these signals over time. Standard models of this process assume that, at a certain point in time, the sensory representation of evidence is a uniform, linear sum of the motion flow across the visual field. Here, we show that the momentary representation of motion evidence is modulated by the spatial configuration of the stimulus through nonuniform inputs and divisive interactions between MT neurons, in a way that impacts perceptual choices. In a motion discrimination task, we find that macaque choices integrate motion signals sublinearly with (i) weaker impact of motion further away from the fovea, (ii) sublinear summation of concurrent motion signals and (iii) spatial suppression effects attenuating the responses to motion in the center of the stimulus. To investigate the neural basis of these effects, we used nonlinear regression models and found nonuniform, heterogeneous spatial substructure within their receptive fields. All three behavioral signatures of nonlinear spatial integration were recapitulated in a physiology-constrained network model of MT, arguing for a sensory origin of these effects. Moreover, we tied mechanistically each of these signatures to a specific network property, namely: (i) cortical magnification, (ii) divisive normalization with (iii) local interactions. Taken together, our results bridge single neuron and network properties to behavior, highlighting the impact of nonlinear spatial integration in sensory circuits on the perception of spatially distributed motion signals.",
+    "is_author": false
   }
 ]

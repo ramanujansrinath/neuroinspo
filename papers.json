@@ -1963,5 +1963,35 @@
     "journal": null,
     "abstract": "Mice lack a fovea, yet they make frequent saccades and fixational drift whose visual function is unknown. Locomotion strongly modulates responses in mouse primary visual cortex (V1), an effect widely attributed to top-down state signals. Here we show that most of this modulation can be accounted for instead by eye movements. We recorded V1 single neuron activity with Neuropixels probes while tracking gaze position and running speed in mice in virtual reality while viewing natural scenes. Encoding models given the gaze-corrected stimulus predicted responses far better than models given the screen image, and for some neurons exceeded the conventional noise ceiling. Locomotion drove saccades and fixational drift through a precise dynamical relationship that led running by about 300 ms, and each saccade elevated drift for several seconds. Saccades and drift in turn transiently elevated V1 activity and stimulus sensitivity by both visual and non-visual effects, and a model driven by eye movements alone, with no locomotion input, captured this increase in both still and running states. Once gaze is measured, running speed on its own accounts for less trial-to-trial firing variance than gaze does, and two thirds of the variance that a conventional analysis attributes to locomotion is instead carried by gaze. We propose that a key function of mouse eye movements is to increase visual sampling of the environment, an effect that increases during locomotion in anticipation of a rapidly changing visual scene.",
     "is_author": false
+  },
+  {
+    "doi": "10.1073/pnas.2622878123",
+    "url": "https://doi.org/10.1073/pnas.2622878123",
+    "thumbnail": "thumbnails/132.png",
+    "title": "Task goals configure the neural encoding of action selection in the caudal prefrontal cortex",
+    "citation": "Rosen et al., 2026",
+    "full_citation": "Rosen, Rantaniemi-David, and Freedman, 2026",
+    "citation_journal": "Proc. Natl. Acad. Sci. U.S.A.",
+    "first_author": "Rosen",
+    "last_author": "Freedman",
+    "pub_date": "2026-12-14",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "abstract": "The prefrontal cortex (PFC), massively expanded in humans through evolution, is critical for the executive control of behavior. It is thought to play this role by representing a subject’s behavioral goals or objectives and computing how to achieve them. Here we show that goal representations flexibly configure the dynamics of action selection in the caudal PFC (cPFC), in and around the frontal eye fields. We conducted neural population recordings from the cPFC in macaque monkeys performing a saccadic task nested inside a visual categorization task. Nesting these demands required subjects to achieve an “inner” objective through one set of eye movements before they could achieve an “outer” objective specified by the categorization task. We found that the cPFC harbored an activity subspace, orthogonal to that explored during saccades to fulfill the inner objective, which consistently represented the categorical outer objective. This enabled activity to experience different dynamics in response to the same array of visual targets, and thus to select different spatial locations, contingent on the goal—a potentially general mechanism through which the prefrontal cortex may translate abstract internal variables into concrete actions.",
+    "is_author": false
+  },
+  {
+    "doi": "10.1038/s41593-026-02528-1",
+    "url": "https://doi.org/10.1038/s41593-026-02528-1",
+    "thumbnail": "thumbnails/133.png",
+    "title": "A cortical functional network mediating naturalistic navigation in humans",
+    "citation": "Zhang et al., 2026",
+    "full_citation": "Zhang, Meschke, and Gallant, 2026",
+    "citation_journal": "Nat Neurosci",
+    "first_author": "Zhang",
+    "last_author": "Gallant",
+    "pub_date": "2026-12-15",
+    "journal": "Nature Neuroscience",
+    "abstract": "Navigation through the real world requires close coordination of perception, planning and action. Although previous studies have suggested that navigation-related information is represented broadly across the human cerebral cortex, the precise anatomical and functional organization of the navigation network is still unclear. Here we used functional magnetic resonance imaging (fMRI) to record brain activity from participants performing a naturalistic navigation task in virtual reality. Banded ridge regression was used to fit high-dimensional voxelwise encoding models (38 feature spaces, 28,134 features) to the data. We found a network of 11 functionally distinct cortical regions that support navigation: 5 prefrontal and 3 parietal regions and 3 previously identified regions located in the visual cortex. Each of these 11 regions represents a unique combination of navigation-related features, and they are organized along broadly distributed functional cortical gradients. These results provide a unified description of the cortical network that mediates naturalistic navigation and will provide useful targets for future studies.",
+    "is_author": false
   }
 ]

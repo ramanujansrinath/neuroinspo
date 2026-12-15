@@ -1,5 +1,85 @@
 [
   {
+    "list_num": 358,
+    "title": "Reading List 358",
+    "pub_date": "2026-12-11",
+    "url": "https://superlab.ca/posts/2026-12-11-list358.html",
+    "papers": [
+      {
+        "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+        "authors": "Hong T., Stauffer W. R.",
+        "year": "2026",
+        "journal": "Science 394:1226-1231",
+        "url": "https://doi.org/10.1126/science.aeh5125",
+        "doi": "10.1126/science.aeh5125"
+      },
+      {
+        "title": "Facilitation of the corticospinal tract via low-frequency deep brain stimulation improves hand function in monkeys with hemiparesis",
+        "authors": "Damiani A. et al.",
+        "year": "2026",
+        "journal": "bioRxiv:2026.11.06.764958",
+        "url": "https://doi.org/10.64898/2026.11.06.764958",
+        "doi": "10.64898/2026.11.06.764958"
+      },
+      {
+        "title": "Automated kinematic scoring of tool-use pantomime gestures in limb apraxia",
+        "authors": "Mulla D. M., Buxbaum L. J., Wong A. L., Michaels J. A.",
+        "year": "2026",
+        "journal": "medRxiv:2026.12.01.26369437",
+        "url": "https://doi.org/10.64898/2026.12.01.26369437",
+        "doi": "10.64898/2026.12.01.26369437"
+      },
+      {
+        "title": "Hebbian self-organization of monosynaptic reflexes in a biologically realistic multiarticular limb",
+        "authors": "Realmuto J., Nozari E., Loeb G. E.",
+        "year": "2026",
+        "journal": "arXiv:2611.23441",
+        "url": "https://doi.org/10.48550/arxiv.2611.23441",
+        "doi": "10.48550/arxiv.2611.23441"
+      },
+      {
+        "title": "Planning While Moving: When Two Hands Are Better Than One",
+        "authors": "Danion F. R., Coudiere A., Leblan-Falzone H., Toussaint L., Bernier P. M.",
+        "year": "2026",
+        "journal": "eneuro 13:ENEURO.0255-26.2026",
+        "url": "https://doi.org/10.1523/eneuro.0255-26.2026",
+        "doi": "10.1523/eneuro.0255-26.2026"
+      },
+      {
+        "title": "Human learning of noninvasive brain–computer interfaces via manifold geometry",
+        "authors": "Busch E. L., Fincke E. C., Lajoie G., Krishnaswamy S., Turk-Browne N. B.",
+        "year": "2026",
+        "journal": "Nature Neuroscience 29:2429-2437",
+        "url": "https://doi.org/10.1038/s41593-026-02311-2",
+        "doi": "10.1038/s41593-026-02311-2"
+      },
+      {
+        "title": "The cost of efficiency in flexible neural representations",
+        "authors": "Dang W., Chen P., Constantinidis C.",
+        "year": "2026",
+        "journal": "Nature Communications",
+        "url": "https://doi.org/10.1038/s41467-026-80079-6",
+        "doi": "10.1038/s41467-026-80079-6"
+      },
+      {
+        "title": "Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds",
+        "authors": "Gajic NAC, Pellegrino A",
+        "year": "2026",
+        "journal": "40th Annual Conference on Neural Information Processing Systems",
+        "url": "https://openreview.net/forum?id=evbVz4WWXN",
+        "doi": null
+      },
+      {
+        "title": "Sensory cortex participation in human motor learning and memory",
+        "authors": "Ostry D. J., Gribble P. L.",
+        "year": "2026",
+        "journal": "Trends in Neurosciences",
+        "url": "https://doi.org/10.1016/j.tins.2026.11.003",
+        "doi": "10.1016/j.tins.2026.11.003"
+      }
+    ]
+  },
+  {
     "list_num": 357,
     "title": "Reading List 357",
     "pub_date": "2026-12-04",

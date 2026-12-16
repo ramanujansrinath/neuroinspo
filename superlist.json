@@ -1,5 +1,93 @@
 [
   {
+    "list_num": 359,
+    "title": "Reading List 359",
+    "pub_date": "2026-12-18",
+    "url": "https://superlab.ca/posts/2026-12-18-list359.html",
+    "papers": [
+      {
+        "title": "Progress and prospects in human connectomics",
+        "authors": "Fornito A., Breakspear M., van den Heuvel M. P.",
+        "year": "2026",
+        "journal": "Science Advances 12",
+        "url": "https://doi.org/10.1126/sciadv.aei8980",
+        "doi": "10.1126/sciadv.aei8980"
+      },
+      {
+        "title": "Magnitude Distance: A Geometric Measure of Dataset Similarity",
+        "authors": "Torkamani S., Gouk H., Sarkar R.",
+        "year": "2026",
+        "journal": "arXiv:2602.08859",
+        "url": "https://doi.org/10.48550/arxiv.2602.08859",
+        "doi": "10.48550/arxiv.2602.08859"
+      },
+      {
+        "title": "Coordination of spike timing among the neurons of the cerebellum",
+        "authors": "Fakharian M. A., Taeckens E. A., Vasserman A. N., Shoup A. M., Shadmehr R.",
+        "year": "2026",
+        "journal": "Nature Neuroscience",
+        "url": "https://doi.org/10.1038/s41593-026-02521-8",
+        "doi": "10.1038/s41593-026-02521-8"
+      },
+      {
+        "title": "Projection-defined modules reveal mouse motor cortex architecture",
+        "authors": "Falasconi A. et al.",
+        "year": "2026",
+        "journal": "Cell 189:8215-8231.e7",
+        "url": "https://doi.org/10.1016/j.cell.2026.08.046",
+        "doi": "10.1016/j.cell.2026.08.046"
+      },
+      {
+        "title": "Abstract representations emerge in human hippocampal neurons during inference",
+        "authors": "Courellis H. S. et al.",
+        "year": "2024",
+        "journal": "Nature 632:841-849",
+        "url": "https://doi.org/10.1038/s41586-024-07799-x",
+        "doi": "10.1038/s41586-024-07799-x"
+      },
+      {
+        "title": "Deciding while walking - extended action-planning horizon in premotor cortex for remote targets",
+        "authors": "Lacal I. et al.",
+        "year": "2026",
+        "journal": "bioRxiv:2026.12.10.772905",
+        "url": "https://doi.org/10.64898/2026.12.10.772905",
+        "doi": "10.64898/2026.12.10.772905"
+      },
+      {
+        "title": "Cerebellar shaping of motor cortical preparatory states underlies predictive control of movement",
+        "authors": "Sinha N. et al.",
+        "year": "2026",
+        "journal": "bioRxiv:2026.12.10.772963",
+        "url": "https://doi.org/10.64898/2026.12.10.772963",
+        "doi": "10.64898/2026.12.10.772963"
+      },
+      {
+        "title": "Meta–decision-making in hierarchical planning",
+        "authors": "Teng T., Dayan P.",
+        "year": "2026",
+        "journal": "Science 394:1259-1264",
+        "url": "https://doi.org/10.1126/science.aeg1460",
+        "doi": "10.1126/science.aeg1460"
+      },
+      {
+        "title": "The Picasso principle for AI-assisted science",
+        "authors": "Quake S. R.",
+        "year": "2026",
+        "journal": "Cell 189:7965-7966",
+        "url": "https://doi.org/10.1016/j.cell.2026.10.030",
+        "doi": "10.1016/j.cell.2026.10.030"
+      },
+      {
+        "title": "Online planning reshapes preparation and initiation in the primate motor circuit",
+        "authors": "Kashefi M. et al.",
+        "year": "2026",
+        "journal": "bioRxiv:2026.12.10.772946",
+        "url": "https://doi.org/10.64898/2026.12.10.772946",
+        "doi": "10.64898/2026.12.10.772946"
+      }
+    ]
+  },
+  {
     "list_num": 358,
     "title": "Reading List 358",
     "pub_date": "2026-12-11",

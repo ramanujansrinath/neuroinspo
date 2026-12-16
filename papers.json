@@ -1993,5 +1993,35 @@
     "journal": "Nature Neuroscience",
     "abstract": "Navigation through the real world requires close coordination of perception, planning and action. Although previous studies have suggested that navigation-related information is represented broadly across the human cerebral cortex, the precise anatomical and functional organization of the navigation network is still unclear. Here we used functional magnetic resonance imaging (fMRI) to record brain activity from participants performing a naturalistic navigation task in virtual reality. Banded ridge regression was used to fit high-dimensional voxelwise encoding models (38 feature spaces, 28,134 features) to the data. We found a network of 11 functionally distinct cortical regions that support navigation: 5 prefrontal and 3 parietal regions and 3 previously identified regions located in the visual cortex. Each of these 11 regions represents a unique combination of navigation-related features, and they are organized along broadly distributed functional cortical gradients. These results provide a unified description of the cortical network that mediates naturalistic navigation and will provide useful targets for future studies.",
     "is_author": false
+  },
+  {
+    "doi": "10.1126/science.aeg1460",
+    "url": "https://doi.org/10.1126/science.aeg1460",
+    "thumbnail": "thumbnails/134.png",
+    "title": "Meta–decision-making in hierarchical planning",
+    "citation": "Teng and Dayan, 2026",
+    "full_citation": "Teng and Dayan, 2026",
+    "citation_journal": "Science",
+    "first_author": "Teng",
+    "last_author": "Dayan",
+    "pub_date": "2026-12-10",
+    "journal": "Science",
+    "abstract": "Hierarchical planning is a divide-and-conquer approach to tackling complex problems. However, its benefits come at the cost of potentially inefficient solutions. The choice to pay this cost is a meta-level choice: a decision about how to decide. We administered a series of structured navigation tasks to test how humans solve this problem, showing that people shift toward hierarchical planning when environments are larger, horizons are longer, resources are limited, or goals are uncertain. This shift shapes not only initial decisions but also the distribution over time of planning effort. A computational model of meta-level decision-making accurately captured these patterns, uncovering the principles by which humans rationally adapt planning strategies to task demands.",
+    "is_author": false
+  },
+  {
+    "doi": "10.1038/s41586-024-07799-x",
+    "url": "https://doi.org/10.1038/s41586-024-07799-x",
+    "thumbnail": "thumbnails/135.png",
+    "title": "Abstract representations emerge in human hippocampal neurons during inference",
+    "citation": "Courellis et al., 2024",
+    "full_citation": "Courellis, Minxha, Cardenas, Kimmel, Reed, Valiante, Salzman, Mamelak, Fusi, and Rutishauser, 2024",
+    "citation_journal": "Nature",
+    "first_author": "Courellis",
+    "last_author": "Rutishauser",
+    "pub_date": "2024-08-14",
+    "journal": "Nature",
+    "abstract": "Humans have the remarkable cognitive capacity to rapidly adapt to changing environments. Central to this capacity is the ability to form high-level, abstract representations that take advantage of regularities in the world to support generalization1. However, little is known about how these representations are encoded in populations of neurons, how they emerge through learning and how they relate to behaviour2,3. Here we characterized the representational geometry of populations of neurons (single units) recorded in the hippocampus, amygdala, medial frontal cortex and ventral temporal cortex of neurosurgical patients performing an inferential reasoning task. We found that only the neural representations formed in the hippocampus simultaneously encode several task variables in an abstract, or disentangled, format. This representational geometry is uniquely observed after patients learn to perform inference, and consists of disentangled directly observable and discovered latent task variables. Learning to perform inference by trial and error or through verbal instructions led to the formation of hippocampal representations with similar geometric properties. The observed relation between representational format and inference behaviour suggests that abstract and disentangled representational geometries are important for complex cognition.",
+    "is_author": false
   }
 ]

@@ -2023,5 +2023,35 @@
     "journal": "Nature",
     "abstract": "Humans have the remarkable cognitive capacity to rapidly adapt to changing environments. Central to this capacity is the ability to form high-level, abstract representations that take advantage of regularities in the world to support generalization1. However, little is known about how these representations are encoded in populations of neurons, how they emerge through learning and how they relate to behaviour2,3. Here we characterized the representational geometry of populations of neurons (single units) recorded in the hippocampus, amygdala, medial frontal cortex and ventral temporal cortex of neurosurgical patients performing an inferential reasoning task. We found that only the neural representations formed in the hippocampus simultaneously encode several task variables in an abstract, or disentangled, format. This representational geometry is uniquely observed after patients learn to perform inference, and consists of disentangled directly observable and discovered latent task variables. Learning to perform inference by trial and error or through verbal instructions led to the formation of hippocampal representations with similar geometric properties. The observed relation between representational format and inference behaviour suggests that abstract and disentangled representational geometries are important for complex cognition.",
     "is_author": false
+  },
+  {
+    "doi": "10.64898/2026.12.11.773121",
+    "url": "https://doi.org/10.64898/2026.12.11.773121",
+    "thumbnail": "thumbnails/136.png",
+    "title": "Decision signals are evenly distributed across movement-tuned neuronal clusters in secondary motor cortex",
+    "citation": "Yin et al., 2026",
+    "full_citation": "Yin, Couto, Khanal, Ryan, Vasquez, Fang, and Churchland, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Yin",
+    "last_author": "Churchland",
+    "pub_date": "2026-12-12",
+    "journal": null,
+    "abstract": "Movements strongly shape cortical activity during decision-making, but what form these movement signals take, and how they are organized relative to decision signals in the same neurons, remain unclear. We recorded from the secondary motor cortex (M2) with Neuropixels probes while freely moving rats performed a multisensory decision task, and used unsupervised segmentation to divide their movements into sub-second \"syllables\". Expert behavior was highly stereotyped: the 20 most frequent syllables accounted for about 90% of movements. M2 neurons fell into distinct categories according to their syllable tuning. By contrast, we found no evidence that the same neurons formed categories in their responses to task conditions (choice, stimulus modality). Although some syllables were closely tied to reporting the choice, during decision formation the upcoming choice could be decoded nearly as well from neurons tuned to those syllables as from neurons tuned to other syllables. Thus, within a single cortical population, movement signals are organized into categories, whereas decision signals are broadly distributed and depend only weakly on a neuron's movement tuning.",
+    "is_author": false
+  },
+  {
+    "doi": "10.64898/2026.12.16.774722",
+    "url": "https://doi.org/10.64898/2026.12.16.774722",
+    "thumbnail": "thumbnails/137.png",
+    "title": "Learning to generalize a categorization rule through alignment of decision-making landscapes",
+    "citation": "Luo et al., 2026",
+    "full_citation": "Luo, Wu, and Okazawa, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Luo",
+    "last_author": "Okazawa",
+    "pub_date": "2026-12-17",
+    "journal": null,
+    "abstract": "Generalizing a learned categorization rule to novel stimuli requires extracting category-defining features and routing them to appropriate behavioral responses. Although invariant category representations in sensory cortex are considered a key substrate for such generalization, whether and how downstream decision-making circuits contribute remains poorly understood. Here we show that, as macaque monkeys learn to generalize an object categorization rule, the ventrolateral prefrontal cortex (PFC) exhibits converging decision-making dynamics, in which multi-dimensional sensory inputs are progressively aligned so that they flow along nearby dynamical landscapes across category exemplars. Monkeys were trained to perform a human-versus-monkey categorization task using a single set of face identities, and then tested on novel identity sets. They initially generalized poorly but learned to generalize well as they experienced more novel face sets. Strikingly, even before generalization learning occurred, PFC activity encoded category information about novel sets as strongly as about the trained sets; instead, what changed with learning was the alignment and proximity of neural geometry across face sets. Concomitantly, decision-making dynamics for novel stimuli were shaped to more effectively transform category signals into choice encoding. Network modeling revealed that reproducing these PFC dynamics requires aligning multi-dimensional sensory inputs, rather than merely adjusting the readout of task-relevant sensory signals. Together, these results suggest that category generalization proceeds through the alignment of signals across exemplars, allowing novel stimuli to draw on geometrically proximal computational resources in neural state space.",
+    "is_author": false
   }
 ]

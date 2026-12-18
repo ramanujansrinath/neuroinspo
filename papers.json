@@ -2053,5 +2053,35 @@
     "journal": null,
     "abstract": "Generalizing a learned categorization rule to novel stimuli requires extracting category-defining features and routing them to appropriate behavioral responses. Although invariant category representations in sensory cortex are considered a key substrate for such generalization, whether and how downstream decision-making circuits contribute remains poorly understood. Here we show that, as macaque monkeys learn to generalize an object categorization rule, the ventrolateral prefrontal cortex (PFC) exhibits converging decision-making dynamics, in which multi-dimensional sensory inputs are progressively aligned so that they flow along nearby dynamical landscapes across category exemplars. Monkeys were trained to perform a human-versus-monkey categorization task using a single set of face identities, and then tested on novel identity sets. They initially generalized poorly but learned to generalize well as they experienced more novel face sets. Strikingly, even before generalization learning occurred, PFC activity encoded category information about novel sets as strongly as about the trained sets; instead, what changed with learning was the alignment and proximity of neural geometry across face sets. Concomitantly, decision-making dynamics for novel stimuli were shaped to more effectively transform category signals into choice encoding. Network modeling revealed that reproducing these PFC dynamics requires aligning multi-dimensional sensory inputs, rather than merely adjusting the readout of task-relevant sensory signals. Together, these results suggest that category generalization proceeds through the alignment of signals across exemplars, allowing novel stimuli to draw on geometrically proximal computational resources in neural state space.",
     "is_author": false
+  },
+  {
+    "doi": "10.48550/arXiv.2611.04565",
+    "url": "https://doi.org/10.48550/arXiv.2611.04565",
+    "thumbnail": "thumbnails/138.png",
+    "title": "Curriculum unlearning in humans and neural networks",
+    "citation": "Rubruck et al., 2026",
+    "full_citation": "Rubruck, Zhang, Saxe, and Summerfield, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Rubruck",
+    "last_author": "Summerfield",
+    "pub_date": "2026-11-03",
+    "journal": "arXiv",
+    "abstract": "During learning, humans often benefit from curricula that teach simple rules before exceptions. However, we lack a computational explanation for this phenomenon. Here, using a canonical behavioural task and modelling with neural networks, we develop and test a theory for why simple-to-complex curricula succeed. We show that during learning, both humans and neural networks show simplicity biases, a tendency to learn simple rules that are underfit to the data. In neural networks this bias is accompanied by compression of neural representations. Simple-to-complex curricula help both types of learners overcome this compression, developing representations (and policy) with appropriate dimensionality for the task. We test and confirm a further prediction from this theory: learners that have been pre-exposed to simple tasks and with more compressed initial representations benefit more from curricula. These findings suggest that curricula help with ``unlearning'' of simple rules.",
+    "is_author": false
+  },
+  {
+    "doi": "10.64898/2026.12.15.774211",
+    "url": "https://doi.org/10.64898/2026.12.15.774211",
+    "thumbnail": "thumbnails/139.png",
+    "title": "Strong Optogenetic Activation of Macaque V1 is Inefficiently Converted into Perceptual Detection",
+    "citation": "Falkowska-Kisiel et al., 2026",
+    "full_citation": "Falkowska-Kisiel, Liza, Cadena-Valencia, Haag, Lanz, Ghezzi, and Schmid, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Falkowska-Kisiel",
+    "last_author": "Schmid",
+    "pub_date": "2026-12-16",
+    "journal": null,
+    "abstract": "Optogenetic stimulation of primary visual cortex (V1) could restore vision, yet how optogenetically evoked activity becomes perception is unknown. We trained two macaques to report visual, electrical or optogenetic V1 stimulation in a yes/no detection task, recording laminar activity during visual and optogenetic trials. Visual and electrical stimulation were reliably detected and scaled with contrast and current, whereas optogenetic sensitivity stayed near chance despite short-latency multi-unit responses that matched or exceeded visual responses in all layers of V1. Whereas visually evoked neural activity differed between detected and missed trials carrying choice-related signals, this was not the case for optogenetically evoked V1 activity. Optogenetic responses lacked the visual laminar onset sequence and followed a different population trajectory, and detection improved as that trajectory approached the visual one. Strong V1 activation can therefore be read out inefficiently, suggesting that reproducing visual population dynamics may matter more for prosthetic stimulation than activation strength.",
+    "is_author": false
   }
 ]

@@ -2083,5 +2083,20 @@
     "journal": null,
     "abstract": "Optogenetic stimulation of primary visual cortex (V1) could restore vision, yet how optogenetically evoked activity becomes perception is unknown. We trained two macaques to report visual, electrical or optogenetic V1 stimulation in a yes/no detection task, recording laminar activity during visual and optogenetic trials. Visual and electrical stimulation were reliably detected and scaled with contrast and current, whereas optogenetic sensitivity stayed near chance despite short-latency multi-unit responses that matched or exceeded visual responses in all layers of V1. Whereas visually evoked neural activity differed between detected and missed trials carrying choice-related signals, this was not the case for optogenetically evoked V1 activity. Optogenetic responses lacked the visual laminar onset sequence and followed a different population trajectory, and detection improved as that trajectory approached the visual one. Strong V1 activation can therefore be read out inefficiently, suggesting that reproducing visual population dynamics may matter more for prosthetic stimulation than activation strength.",
     "is_author": false
+  },
+  {
+    "doi": "10.64898/2026.12.22.773976",
+    "url": "https://doi.org/10.64898/2026.12.22.773976",
+    "thumbnail": "thumbnails/140.png",
+    "title": "Shared hippocampal vulnerability across common brain disorders aligns with a lifespan growth axis",
+    "citation": "Mo et al., 2026",
+    "full_citation": "Mo, Zhu, Zhuo, DeKraker, Zuo, Alzheimer’s Disease Neuroimaging Initiative, Chinese Brain Health Imaging Consortium (CHART), Bernhardt, Liu, and Yu, 2026",
+    "citation_journal": "(preprint)",
+    "first_author": "Mo",
+    "last_author": "Yu",
+    "pub_date": "2026-12-26",
+    "journal": null,
+    "abstract": "The hippocampus is a unique brain structure, implicated in diverse cognitive functions, undergoing marked changes across the lifespan, and being highly vulnerable to disease. Using magnetic resonance imaging data from 34,973 healthy individuals aged 4-90 years, we establish more fine-grained vertex-wise normative models of hippocampal morphology and map these lifespan trajectories onto a single parsimonious growth axis. Concurrently, the lifespan growth axis aligns closely with a shared axis of hippocampal structural changes observed in 7,203 patients across 14 common neurological and psychiatric disorders, indicating that locations undergoing more pronounced change across the healthy lifespan also tend to be more vulnerable across disorders. In addition, the lifespan growth and disease axes are associated with different molecular and bioenergetic substrates. Notably, individual axis expression profiles efficiently capture cognition-related information across diagnoses and in independent cohorts. By showing a shared organization between lifespan and cross-disorder effects, our work provides a unified framework for understanding the human hippocampus in health and disease.",
+    "is_author": false
   }
 ]
